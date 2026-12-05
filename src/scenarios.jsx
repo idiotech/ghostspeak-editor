@@ -76,6 +76,14 @@ const { Point, Track, Segment } = BaseBuilder.MODELS;
 
 const scenarioFilters = [
   <TextInput label="搜尋" source="name" alwaysOn key="name" />,
+  // switched off clears the filter rather than asking for public: false
+  <BooleanInput
+    label="只顯示正式上架"
+    source="public"
+    alwaysOn
+    key="public"
+    parse={(v) => (v ? true : "")}
+  />,
 ];
 // const cdnRoot = 'http://daqiaotou-storage.floraland.tw/ghostspeak_editor';
 
