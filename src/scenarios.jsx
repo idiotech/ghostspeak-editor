@@ -842,6 +842,14 @@ const InputForm = (props) => {
       <TextInput label="名稱" source="name" sx={longInputSx} />
       <TextInput label="顯示名稱" source="displayName" sx={longInputSx} />
       <TextInput label="說明" source="description" multiline fullWidth />
+      <TextInput
+        label="筆記"
+        source="notes"
+        multiline
+        fullWidth
+        minRows={3}
+        helperText="作者自己的筆記，不會發佈，也不影響劇本。"
+      />
       {!props.create && (
         <NumberInput label="順序" source="ordinal" defaultValue={Date.now()} />
       )}
